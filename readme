@@ -1,0 +1,15 @@
+FLOW OF CODE
+
+URL input
+
+http add
+
+urlparse()
+
+domain, path nikalo
+
+Invalid URL check
+
+Extension check
+
+Risk logic
